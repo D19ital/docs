@@ -1,11 +1,12 @@
 ---
 title: Об Entropy
 weight: 1
+layout_lightbox: true
 ---
 
 Откройте **Настройки → Об Entropy**, чтобы посмотреть версию приложения и проверить обновления
 
-![Об Entropy](/images/entropy-0.7/about-ru.jpg)
+{{< layout-lightbox src="/images/entropy-0.7/about-ru.jpg" alt="Об Entropy" width="900" >}}
 
 | Поле или кнопка | Назначение |
 | --- | --- |

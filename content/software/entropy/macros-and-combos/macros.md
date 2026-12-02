@@ -1,11 +1,12 @@
 ---
 title: Макросы
 weight: 1
+layout_lightbox: true
 ---
 
 Макрос выполняет несколько действий одним нажатием — например, вводит текст и нажимает Enter
 
-![Редактор макросов](/images/entropy-0.7/macros-ru.jpg)
+{{< layout-lightbox src="/images/entropy-0.7/macros-ru.jpg" alt="Редактор макросов" width="900" >}}
 
 ## Создание макроса
 

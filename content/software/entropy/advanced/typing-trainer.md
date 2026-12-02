@@ -1,11 +1,12 @@
 ---
 title: Тренажёр печати
 weight: 2
+layout_lightbox: true
 ---
 
 Тренажёр помогает проверить скорость и точность печати
 
-![Результат теста](/images/entropy-0.7/typing-trainer-ru.jpg)
+{{< layout-lightbox src="/images/entropy-0.7/typing-trainer-ru.jpg" alt="Результат теста" width="900" >}}
 
 ## Начать тест
 

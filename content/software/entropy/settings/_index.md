@@ -2,11 +2,12 @@
 title: Настройки
 weight: 6
 bookCollapseSection: true
+layout_lightbox: true
 ---
 
 Откройте **Настройки → Настройки приложения**
 
-![Настройки приложения](/images/entropy-0.7/app-settings-ru.jpg)
+{{< layout-lightbox src="/images/entropy-0.7/app-settings-ru.jpg" alt="Настройки приложения" width="900" >}}
 
 ## Язык и подписи клавиш
 

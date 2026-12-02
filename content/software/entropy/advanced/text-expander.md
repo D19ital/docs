@@ -1,6 +1,7 @@
 ---
 title: Экспандер текста
 weight: 1
+layout_lightbox: true
 ---
 
 Экспандер заменяет сокращения готовым текстом — например, `:h` на `Hello`
@@ -20,7 +21,7 @@ weight: 1
 5. Проверьте, что оба разрешения выданы, а перехват клавиш **Активен**
 6. Включите экспандер
 
-![Разрешения экспандера в macOS](/images/entropy-0.7/expander-macos-ru.jpg)
+{{< layout-lightbox src="/images/entropy-0.7/expander-macos-ru.jpg" alt="Разрешения экспандера в macOS" width="900" >}}
 
 ## Linux: GNOME/IBus {#linux-gnomeibus}
 

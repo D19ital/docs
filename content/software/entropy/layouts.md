@@ -1,11 +1,12 @@
 ---
 title: Раскладка
 weight: 2
+layout_lightbox: true
 ---
 
 В разделе **Раскладка** можно менять назначения клавиш, настраивать слои и сохранять раскладку в файл
 
-![Выбор действия для клавиши](/images/entropy-0.7/key-picker-ru.jpg)
+{{< layout-lightbox src="/images/entropy-0.7/key-picker-ru.jpg" alt="Выбор действия для клавиши" width="900" >}}
 
 ## Назначение клавиши
 

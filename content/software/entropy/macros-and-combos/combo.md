@@ -1,11 +1,12 @@
 ---
 title: Combo
 weight: 3
+layout_lightbox: true
 ---
 
 Combo выполняет одно действие при одновременном нажатии нескольких клавиш
 
-![Редактор Combo](/images/entropy-0.7/combo-ru.jpg)
+{{< layout-lightbox src="/images/entropy-0.7/combo-ru.jpg" alt="Редактор Combo" width="900" >}}
 
 ## Настройка
 
