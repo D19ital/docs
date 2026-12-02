@@ -17,13 +17,13 @@ aliases:
 
 Скачайте сборку для своей системы со страницы [Entropy 0.7](https://github.com/ergohaven/entropy/releases/tag/v0.7)
 
-#### Windows
+**Windows**
 
 Сохраните `.exe` в удобную папку и запустите — установка не нужна
 
 Если приложение сообщает об отсутствии компонентов Visual C++, установите [Microsoft Visual C++ v14 x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
 
-#### macOS
+**macOS**
 
 1. Выберите `arm64` для Mac с Apple Silicon или `x86_64` для Mac с Intel
 2. Откройте `.dmg` и перетащите Entropy в папку **Программы**
@@ -31,7 +31,7 @@ aliases:
 
 Если macOS блокирует запуск, откройте **Системные настройки → Конфиденциальность и безопасность** и разрешите запуск Entropy
 
-#### Linux
+**Linux**
 
 Выберите сборку x86_64 для своей системы:
 
@@ -50,7 +50,7 @@ aliases:
 
 {{< details title="Подключение по USB и Bluetooth" closed="true" >}}
 
-#### USB
+**USB**
 
 1. Подключите клавиатуру кабелем с передачей данных
 2. Откройте Entropy
@@ -58,7 +58,7 @@ aliases:
 
 Одно устройство открывается автоматически — если их несколько, выберите нужное в меню **Раскладка**
 
-#### Bluetooth
+**Bluetooth**
 
 1. Подключите клавиатуру в настройках Bluetooth вашей системы
 2. Выберите её Bluetooth-подключение в Entropy
