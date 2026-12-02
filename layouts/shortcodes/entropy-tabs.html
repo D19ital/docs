@@ -4,8 +4,8 @@
 <style>
 .entropy-tabs { margin: 1rem 0; --et-bg: #fcfbfa; --et-active: #eee0e2; --et-text: #363335; --et-border: #ded8d9; }
 .dark .entropy-tabs { --et-bg: #222124; --et-active: #55383f; --et-text: #eee9eb; --et-border: #464044; }
-.entropy-tabs__list { display: inline-flex; max-width: 100%; padding: 4px; border: 1px solid var(--et-border); border-radius: 999px; background: var(--et-bg); }
-.entropy-tabs__list button { margin: 0; padding: 8.8px 12px; border: 0; border-radius: 999px; background: transparent; color: var(--et-text); font: inherit; font-size: .8rem; font-weight: 650; line-height: 1.4; cursor: pointer; }
+.entropy-tabs__list { display: flex; box-sizing: border-box; width: min(100%, 22rem); max-width: 100%; margin: 0 auto 1rem; padding: 4px; border: 1px solid var(--et-border); border-radius: 999px; background: var(--et-bg); }
+.entropy-tabs__list button { flex: 1 1 0%; min-width: 0; text-align: center; margin: 0; padding: 8.8px 12px; border: 0; border-radius: 999px; background: transparent; color: var(--et-text); font: inherit; font-size: .8rem; font-weight: 650; line-height: 1.4; cursor: pointer; }
 .entropy-tabs__list button[aria-selected="true"] { background: var(--et-active); }
 .entropy-tabs__list button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .entropy-tabs__panel { padding-top: .75rem; }
