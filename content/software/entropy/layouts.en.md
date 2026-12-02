@@ -1,132 +1,119 @@
 ---
-title: Layouts and layers
-weight: 3
-layout_lightbox: true
-video_lightbox: true
-prev: quick-start
-next: features
+title: Layout
+weight: 2
 ---
 
-## Assigning a key
+Start with a connected device — its firmware determines the available actions and number of layers
 
-1. Open **Layout**
-2. Select the required layer
-3. Click a key or encoder action
-4. Select a new action in the key picker
+![Entropy 0.7 — key-picker](/images/entropy-0.7/key-picker-en.jpg)
 
-The picker accepts a physical key press from a regular keyboard or a mouse selection
+## Key assignment
 
-{{< video autoplay="true" loop="true" muted="true" src="/video/entropy/key-picker-en.mp4" >}}
+1. Select the required layer
+2. Click a key or available encoder action on the layout
+3. Choose an action in the picker or find it using search
+4. Wait for writing to finish and test the physical press
 
-## Key picker sections
+For example, searching `caps` finds **Caps Lock** across categories — **Undo** reverses the last supported change
 
-| Section | Purpose |
+## Picker categories
+
+| Category | Contents |
 | --- | --- |
-| **Basic** | Letters, numbers, navigation, F1–F24 function keys, and numpad |
-| **Symbols** | Symbols that depend on the active operating-system layout |
-| **Universal** | EN/RU-independent punctuation and compatible RMK layout controls |
-| **Modifiers** | Modifiers, layer actions, Mod+Key, Mod-Tap, and One-Shot Mod |
-| **Special** | System, media, mouse, RGB, and special actions |
-| **Macros** | Select and edit device macros |
-| **Tap Dance** | Select and edit Tap Dance actions |
-| **Custom** | Custom keycodes exposed by the firmware |
+| Basic | Letters, digits, navigation, function keys and numpad |
+| Symbols | Regular symbols whose output depends on the OS layout |
+| Universal | Punctuation and control actions on supported firmware |
+| Mods | Modifiers and layer actions |
+| Special | System, media and other supported actions |
+| Macros / Tap Dance | Slots provided by firmware |
+| Custom | Custom codes from the connected firmware |
 
-Some sections appear only when the firmware supports them
-
-F13–F24 are available as regular function keys in the main picker and nested action pickers
-
-### Mod+Key and Mod-Tap
-
-- **Mod+Key** always sends the selected modifier together with another key
-- **Mod-Tap** acts as a regular key when tapped and as a modifier when held
-- Right-click changes the secondary key, while `Ctrl + right-click` switches the modifier side where supported
+Not every category or action is available on every device
 
 ## Layers
 
-A layer is a separate set of assignments for the same physical keys
+A layer is a set of assignments for the same physical positions — layer `0` usually serves as the base
 
-Layer `0` is normally the base layer, while higher layers contain navigation, symbols, mouse functions, media, and other actions
+Selecting a layer in the editor changes what you edit, not the keyboard's active layer while typing
 
-{{< video autoplay="true" loop="true" muted="true" src="/video/entropy/layers-en.mp4" >}}
+### Navigation and names
 
-### Switching and names
-
-- Click the arrows beside the layer name
-- Scroll the mouse wheel over the layout
-- Use the `Left` and `Right` keys
+- Use the arrows beside the layer name, the mouse wheel over the layout, or `Left` and `Right`
 - Click the layer name to rename it
-- Hover over a layer key to preview its target layer
-- Right-click a layer key to open its target layer
-
-Layer names are saved to compatible firmware and included in `.entlayout`
+- Enable layer hover preview in App settings to preview the target of a layer key
 
 ### Layer actions
 
-| Action | Behavior |
+| Action | Purpose |
 | --- | --- |
-| `MO` | Activates a layer while held |
-| `TG` | Toggles a layer on or off |
-| `OSL` | Activates a layer for the next key press |
-| `TT` | Works like `MO` when held and toggles the layer after a series of taps |
-| `TO` | Switches to the selected layer and disables other active layers |
-| `DF` | Changes the default base layer |
-| `LT` | Sends a key when tapped and activates a layer when held |
-| `Inherit` | Inherits the assignment from a lower layer |
-| `None` | Disables the position on the current layer |
+| `MO` | Activate a layer while held |
+| `TG` | Toggle a layer |
+| `TO` | Move to a specified layer |
+| `LT` | Send a key on tap, activate a layer on hold |
+| `Inherit` | Skip this position and use a lower active layer's assignment |
+| `None` | Perform no action at this position |
+
+Use actions offered by your firmware's picker and keep a way back to the base layer
 
 ## Layer operations
 
-Open **Layout → Layer operations**
+**Layout → Layer operations** offers copy, paste, mirror and filling the current layer with **None** or **Inherit**
 
-- **Copy layer** — copies all keys and compatible encoder assignments
-- **Paste layer** — pastes the copy into a layer with matching geometry
-- **Mirror layer** — swaps left and right positions and modifier sides
-- **All keys — None** — disables every position on the current layer
-- **All keys — Inherit** — inherits every position from lower layers
-- **Undo layer change** — restores the state before the latest group operation
+Export `.entlayout` before bulk changes — filling with **None** disables actions on the selected layer, while **Inherit** keeps lower active layer assignments accessible
 
-{{< video autoplay="true" loop="true" muted="true" src="/video/entropy/layer-operations-en.mp4" >}}
+## Import and export `.entlayout`
 
-{{< callout type="warning" >}}
-Export a layout backup before filling or mirroring a layer
-{{< /callout >}}
+An `.entlayout` file backs up assignments and supported layout settings — it is neither firmware nor an image
 
-## `.entlayout` import and export
+### Export
 
-Open **Layout** and select **Export layout** to save a portable backup
+1. Select **Layout → Export layout**
+2. Save the file with a recognizable name, such as the device model and date
+3. Keep a separate copy before importing or updating firmware
 
-Depending on device capabilities, the file can include:
+Contents depend on device capabilities — do not treat the file as a universal complete backup of every keyboard setting
 
-- Key and encoder maps
-- Encoder visibility and layout geometry options
-- Layer names
-- Macros, Combos, Tap Dance, Key Overrides, and Alt Repeat
-- Compatible portable firmware settings: Auto Shift, Tap-Hold, One Shot, Mouse Keys, Magic, Grave Escape, and touchpad options
-- Layout-related Text Expander settings
+### Import
 
-During import, Entropy first creates an automatic backup of the current device and then displays a report of imported and skipped sections
+1. Connect the target device
+2. Open **Layout → Import layout** and select `.entlayout`
+3. Wait for completion without disconnecting the device
+4. Read the report for applied, skipped and incompatible sections
+5. Check assignments, layer switching and supported additional actions
 
-On compatible RMK firmware, Universal Symbols and Russian letters used as Combo outputs or in any Tap Dance action are exported and imported without loss
+Entropy creates an automatic backup of the current layout before applying an import
 
-**Exact mapping** is used for the same device, while **universal mapping** transfers compatible positions between different layouts
-
-Portable settings are applied only when the target device supports a matching setting and format. The import report lists unsupported, incompatible, and failed values
-
-Do not disconnect the device until the file has been applied
-
-{{< video autoplay="true" loop="true" muted="true" src="/video/entropy/entlayout-en.mp4" >}}
+The same model uses exact mapping — transfers between different devices are limited by geometry, action and firmware-setting compatibility
 
 ## Image and PDF export
 
-Select **Layout → Export image**, then choose:
+Open **Layout → Export layout image**, select format, theme, key legends, layer names and the required layers, then save
 
-- PNG, SVG, or PDF
-- One or more layers
-- Current, light, or dark theme
-- Key legend order
+PNG, SVG and PDF are available — use PNG for a simple reference sheet and select the required format in the same window
 
-PDF creates one A4 page for each selected layer and chooses the page orientation automatically
+An image cannot restore keyboard assignments — use `.entlayout` for restoration
 
-{{< layout-lightbox src="/images/entropy/layout-export.jpg" alt="Multi-layer export" width="720" >}}
+Russian legend profiles affect the editor, picker and exported images, see [Settings](../settings/#russian-legend-profiles)
 
-{{< video autoplay="true" loop="true" muted="true" src="/video/entropy/image-export-en.mp4" >}}
+## Layout Indicator
+
+Open **Layout → Layout Indicator** for a separate window showing the active layer and highlighted presses when supported by the device
+
+- Resize the window
+- Show pressed keys only or the full layout
+- Adjust opacity through the visibility menu
+- Use the light/dark theme switch and pin control
+
+The indicator layer may differ from the editor selection — the indicator reflects keyboard activity, while the editor shows the layer being edited
+
+## About device
+
+Open **Layout → About device** to inspect the model and firmware information
+
+Supported firmware update profiles provide installed and latest versions, update status, package name and **Check**, **Download**, **Changelog** controls
+
+If the update profile is unsupported, these rows are not guaranteed on every Vial device
+
+**Download** opens a package download, not automatic flashing — save `.entlayout` and follow your model's instructions on the [Firmware](/firmware/) page
+
+Application updates are separate, under [About Entropy](../settings/about/)
