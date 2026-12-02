@@ -12,7 +12,7 @@ work.mkdir(parents=True, exist_ok=True)
 config = work / 'preview.json'
 config.write_text(json.dumps({'languages': {lang: {'baseURL': base + lang + '/', 'params': {'brandURL': base + lang + '/'}} for lang in ('ru', 'en')}, 'params': {'editURL': {'enable': False}}}))
 output = work / 'public'
-subprocess.run(['hugo', '--config', f'hugo.yaml,{config}', '--minify', '--destination', str(output), '--cacheDir', str(work / 'hugo-cache'), '--resourceDir', str(work / 'resources')], check=True)
+subprocess.run(['hugo', '--config', f'hugo.yaml,{config}', '--minify', '--destination', str(output), '--cacheDir', str(work / 'hugo-cache')], check=True)
 subprocess.run(['node', 'scripts/test-firmware-picker.cjs', str(output)], check=True)
 subprocess.run(['node', 'scripts/test-firmware-release-links.cjs'], check=True)
 for lang, host in [('ru', 'docs.eh.works'), ('en', 'docs.eh.industries')]:
