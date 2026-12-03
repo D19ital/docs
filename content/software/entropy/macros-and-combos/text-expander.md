@@ -2,7 +2,7 @@
 title: Экспандер текста
 weight: 4
 aliases:
-  - /software/entropy/macros-and-combos/text-expander/
+  - /software/entropy/advanced/text-expander/
 layout_lightbox: true
 ---
 
