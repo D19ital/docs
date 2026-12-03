@@ -12,5 +12,3 @@ bookCollapseSection: true
   {{< card link="key-overrides" title="Переопределение клавиш" subtitle="Замена действия при удержании модификатора" >}}
   {{< card link="tap-hold-one-shot" title="Tap-Hold и One Shot" subtitle="Короткие нажатия, удержания и одноразовые действия" >}}
 {{< /cards >}}
-
-Доступность этих функций зависит от прошивки клавиатуры
