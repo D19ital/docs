@@ -1,6 +1,8 @@
 ---
 title: Экспандер текста
-weight: 1
+weight: 4
+aliases:
+  - /software/entropy/macros-and-combos/text-expander/
 layout_lightbox: true
 ---
 

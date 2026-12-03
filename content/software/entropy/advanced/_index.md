@@ -1,5 +1,5 @@
 ---
-title: Дополнительно
+title: Дополнительные возможности
 weight: 5
 bookCollapseSection: true
 aliases:
@@ -7,7 +7,6 @@ aliases:
 ---
 
 {{< cards cols="2" >}}
-  {{< card link="text-expander" title="Экспандер текста" subtitle="Замена сокращений готовым текстом" >}}
   {{< card link="typing-trainer" title="Тренажёр печати" subtitle="Проверка скорости и точности" >}}
-  {{< card link="key-overrides" title="Переопределение клавиш" subtitle="Другое действие при удержании модификатора" >}}
+  {{< card link="matrix-tester" title="Тестер матрицы" subtitle="Проверка физических клавиш" >}}
 {{< /cards >}}

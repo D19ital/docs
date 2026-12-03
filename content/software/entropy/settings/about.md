@@ -1,6 +1,6 @@
 ---
 title: Об Entropy
-weight: 1
+weight: 4
 layout_lightbox: true
 ---
 

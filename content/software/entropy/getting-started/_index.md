@@ -1,5 +1,5 @@
 ---
-title: Начало работы
+title: Быстрый старт
 weight: 1
 aliases:
   - /software/entropy/getting-started/installation/

@@ -1,6 +1,8 @@
 ---
 title: Переопределение клавиш
-weight: 3
+weight: 5
+aliases:
+  - /software/entropy/macros-and-combos/key-overrides/
 ---
 
 Переопределение меняет действие клавиши при удержании модификатора — например, Shift + Backspace может выполнять Delete
