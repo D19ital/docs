@@ -1,6 +1,7 @@
 ---
 title: Быстрый старт
 weight: 1
+layout_lightbox: true
 aliases:
   - /software/entropy/getting-started/installation/
   - /software/entropy/getting-started/connection/
@@ -61,21 +62,21 @@ aliases:
 
 1. Подключите клавиатуру кабелем с передачей данных
 2. Откройте Entropy
-3. Дождитесь появления раскладки
-
-Одно устройство открывается автоматически. Если их несколько, выберите нужное в меню **Раскладка**
 
 {{< /entropy-tab >}}
 {{< entropy-tab title="Bluetooth" >}}
 
 1. Подключите клавиатуру в настройках Bluetooth вашей системы
-2. Выберите её Bluetooth-подключение в Entropy
-3. Дождитесь загрузки раскладки
-
-Если устройство отображается и по USB, и по Bluetooth, выберите нужное подключение
+2. Откройте Entropy
 
 {{< /entropy-tab >}}
 {{< /entropy-tabs >}}
+
+Если устройств несколько, выберите нужное на стартовом окне Entropy
+
+{{< layout-lightbox src="/images/entropy-0.7/device-selection-ru.jpg" alt="Выбор клавиатуры на стартовом окне Entropy" width="900" >}}
+
+Дождитесь появления раскладки
 
 Не отключайте клавиатуру и не переключайте устройство до завершения загрузки
 
