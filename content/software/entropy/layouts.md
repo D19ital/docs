@@ -22,7 +22,7 @@ layout_lightbox: true
 
 ### Пикер клавиш
 
-{{< layout-lightbox src="/images/entropy-0.7/picker-basic-ru.jpg" alt="Пикер клавиш: вкладка Базовые в Entropy 0.7" width="900" >}}
+{{< layout-lightbox src="/images/entropy-0.7/picker-basic-ru-approved.jpg" alt="Пикер клавиш: вкладка Базовые в Entropy 0.7" width="900" >}}
 
 | Вкладка | Содержимое |
 | --- | --- |
@@ -53,7 +53,7 @@ layout_lightbox: true
 - Нажмите на название слоя, чтобы переименовать его
 - Нажмите клавишу перехода на слой правой кнопкой мыши, чтобы открыть этот слой в редакторе
 
-{{< layout-lightbox src="/images/entropy-0.7/layer-name-ru.jpg" alt="Выбор слоя и название Основной в редакторе раскладки" width="900" >}}
+{{< layout-lightbox src="/images/entropy-0.7/layers-switch-rename-ru-v2.gif" alt="Переключение слоёв стрелками и колёсиком мыши, переименование и переход по правому клику на клавише-модификаторе слоя" width="900" >}}
 
 ### Действия со слоями
 
