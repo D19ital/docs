@@ -43,9 +43,9 @@ jobs:
           HUGO_ENV: production
           PREVIEW_BASE_URL: https://d19ital.github.io/docs/
         run: python3 scripts/build-preview.py
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ runner.temp }}/entropy-preview/public
       - name: Deploy preview
         id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
